@@ -5,6 +5,7 @@ Aplikasi web full-stack berbasis server-side untuk mengelola inventaris gudang: 
 - **Nama:** Fauzi Ilyas Saputra
 - **NIM:** 25110300008
 - **Aplikasi live:** https://uas-wad.onrender.com
+- **VIdeo demo:** https://www.loom.com/share/4e448d5be4f24282a4ee9e415a435d46 
 - **Repository:** https://github.com/fauziilyassaputra/uas-wad
 
 > Catatan: instance gratis di Render tertidur saat tidak dipakai, sehingga permintaan pertama bisa memakan waktu sekitar satu menit. Tunggu hingga halaman tampil, lalu muat ulang jika perlu. Kredensial aplikasi live tercantum pada dokumen pengumpulan, bukan di README ini.
